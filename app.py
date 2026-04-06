@@ -8,7 +8,7 @@ def home():
     return jsonify({
         "status": "ok",
         "message": "Lab3 CI/CD App",
-        "version": os.getenv("APP_VERSION", "1.0.0"),
+        "version": os.getenv("APP_VERSION", "2.0.0"),
         "pod": os.getenv("HOSTNAME", "unknown")
     })
 
